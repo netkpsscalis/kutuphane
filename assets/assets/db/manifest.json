@@ -1,0 +1,20 @@
+{
+ "surum": "202612271727-8cbb7f97",
+ "boyut": 213757952,
+ "sha256": "8cbb7f971e34bacde36a3d2ccd021c93b51a3780222e30ed2f5c368293529673",
+ "parcalar": [
+  "kutuphane.db.000.parca",
+  "kutuphane.db.001.parca",
+  "kutuphane.db.002.parca",
+  "kutuphane.db.003.parca",
+  "kutuphane.db.004.parca",
+  "kutuphane.db.005.parca",
+  "kutuphane.db.006.parca",
+  "kutuphane.db.007.parca",
+  "kutuphane.db.008.parca",
+  "kutuphane.db.009.parca",
+  "kutuphane.db.010.parca",
+  "kutuphane.db.011.parca",
+  "kutuphane.db.012.parca"
+ ]
+}
